@@ -11,6 +11,7 @@ Public repositories on Jeremiah Paul Benyaminsz’s GitHub, including prototypes
 
 ## Web projects
 
+- [GBI Pondok Daud Website](https://github.com/codjere/Gbi-Pondok-Daud-Web) — Laravel website project with system specifications and documentation.
 - [Bahari Edu](https://github.com/codjere/Bahari-Edu) — Learning management system project for students.
 - [React Kanban Board](https://github.com/codjere/Kanban-React-Simple) — Practice project with drag-and-drop tasks and editable columns.
 - [Wilify](https://github.com/codjere/Wilify_PlatformMusik) — Music website project with frontend source and Figma design files.
@@ -21,6 +22,7 @@ Public repositories on Jeremiah Paul Benyaminsz’s GitHub, including prototypes
 - [School Profile Website](https://github.com/codjere/website-profil-sekolah) — School website layout practice.
 - [Zodiac Checker](https://github.com/codjere/Zodiac_Checker) — Small HTML project.
 - [Simple Calculator](https://github.com/codjere/Kalkulator-simpel) — Calculator interface exercise.
+- [Anemia Reminder Website](https://github.com/codjere/Peningat-Anemia) — React and Vite frontend project exploring an anemia reminder interface.
 
 ## Data and machine learning
 
@@ -28,6 +30,7 @@ Public repositories on Jeremiah Paul Benyaminsz’s GitHub, including prototypes
 - [Chatbot Notebook](https://github.com/codjere/ChatbotbyJere.ipynb) — Chatbot exploration in Jupyter.
 - [K-Nearest Neighbors Practice](https://github.com/codjere/KNN-Jere-from-Samson-Zang) — KNN implementation practice based on reference code credited in the repository name.
 - [Notebook Exercises](https://github.com/codjere/belajarIPYNBJere) — Jupyter learning exercises.
+- [Online Elections Technology Research](https://github.com/codjere/Research-Tim) — Collaborative research on technology and facial recognition in online elections.
 
 ## Coursework and small builds
 
