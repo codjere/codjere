@@ -1,3 +1,5 @@
+![Jeremiah Paul Benyaminsz · Python, Odoo ERP, and Backend Automation](./portfolio-banner.jpg)
+
 # Jeremiah Paul Benyaminsz
 
 I build Python tools, Odoo workflows, and backend automations. I'm a software programmer intern at HashMicro and a computer science student at BINUS University.
